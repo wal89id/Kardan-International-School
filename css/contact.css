@@ -1,0 +1,55 @@
+body,html{
+	font-family:Roboto,sans-serif,arial;
+	background: #fff;
+	height:1500px;
+}
+.cont-div{
+	height: 700px;
+	margin-top:30px;
+}
+.contact-div{
+	height:700px;
+}
+.location-div{
+	height:700px;
+	margin-left:0px;
+}
+.calling-div{
+	background:#E6E6FA;
+	height: 200px;
+	margin-left:110px;
+	margin-top:20px;
+}
+.width-80{
+	width:80%;
+	float:left;
+}
+.width-70{
+	width:70%;
+	float:left;
+}
+
+.calling-div-img{
+	margin-top:70px;
+	margin-left:20px;
+	height:50px;
+}
+.calling-div-p{
+	height:100px;
+	margin-top:70px;
+}
+.cont-h3-des{
+	font-family:serif;
+}
+.h3-calling-des{
+	font-family:cursive;
+	color:gray;
+}
+.map-pos{
+	margin-top:96px;
+	margin-left:10px;
+}
+.map-title{
+	margin-top:20px;
+	margin-left:20px;
+}
